@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Membership Page</title>
+
+    <link rel="stylesheet" href="./membership.css" />
+    <link rel="stylesheet" href="../style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="logo">
+        <a href="../index.html">
+          <img
+            src="../logo.png"
+            alt="My Gym Fitness Logo"
+            class="logo_img"
+            width="80"
+          />
+        </a>
+        <h1 class="logot">My Gym Fitness</h1>
+      </div>
+
+      <nav>
+        <ul class="navbar">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../classes/classes.html">Classes</a></li>
+          <li><a href="./membership.html" class="active">Membership</a></li>
+          <li><a href="../trainers/trainers.html">Trainers</a></li>
+          <li><a href="../contact/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- PLANS -->
+      <section id="plans">
+        <h2>Choose Your Membership Plan</h2>
+        <p>
+          Select the plan that fits your goals and budget. All plans include
+          full gym access.
+        </p>
+
+        <!-- BRONZE -->
+        <article class="plan-card bronz">
+          <img
+            class="bronze"
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Bronze_square.svg/960px-Bronze_square.svg.png"
+            width="100"
+            alt="Bronze plan icon"
+          />
+          <h3>Bronze Plan</h3>
+          <p><strong>Monthly</strong> — Best for beginners</p>
+
+          <dl>
+            <dt>Access</dt>
+            <dd>Basic gym equipment (Cardio + Weights)</dd>
+
+            <dt>Locker Rooms</dt>
+            <dd>Full use of locker rooms and showers</dd>
+
+            <dt>Trainer</dt>
+            <dd>One introductory session</dd>
+
+            <dt>Classes</dt>
+            <dd>Not included</dd>
+
+            <dt>Pool</dt>
+            <dd>Not included</dd>
+          </dl>
+        </article>
+
+        <!-- SILVER -->
+        <article class="plan-card silver">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Silver_square.svg/500px-Silver_square.svg.png"
+            width="100"
+            alt="Silver plan icon"
+          />
+          <h3>Silver Plan</h3>
+          <p><strong>Quarterly</strong> — Most popular choice</p>
+
+          <dl>
+            <dt>Access</dt>
+            <dd>All Bronze benefits</dd>
+
+            <dt>Classes</dt>
+            <dd>Unlimited (CrossFit, Yoga, HIIT)</dd>
+
+            <dt>Trainer</dt>
+            <dd>4 sessions per month</dd>
+
+            <dt>Pool</dt>
+            <dd>Swimming pool access</dd>
+
+            <dt>Nutrition</dt>
+            <dd>Basic nutrition guide</dd>
+          </dl>
+        </article>
+
+        <!-- GOLD -->
+        <article class="plan-card gold">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Gold_square.svg/500px-Gold_square.svg.png"
+            width="100"
+            alt="Gold plan icon"
+          />
+          <h3>Gold Plan</h3>
+          <p><strong>Annual</strong> — Best value for serious athletes</p>
+
+          <dl>
+            <dt>Access</dt>
+            <dd>All Silver benefits</dd>
+
+            <dt>Hours</dt>
+            <dd>24/7 gym access</dd>
+
+            <dt>Nutrition</dt>
+            <dd>Full program + free protein drink</dd>
+
+            <dt>Trainer</dt>
+            <dd>Unlimited sessions</dd>
+
+            <dt>Priority</dt>
+            <dd>VIP locker + priority booking</dd>
+          </dl>
+        </article>
+      </section>
+
+      <!-- REGISTER -->
+      <section id="register">
+        <h2>Register Now</h2>
+        <p>Fill in the form below to create your membership account.</p>
+
+        <form action="#" method="POST">
+          <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="full-name">Full Name</label>
+            <input
+              type="text"
+              id="full-name"
+              name="full_name"
+              placeholder="e.g. Ali Benali"
+              autocomplete="name"
+              required
+            />
+
+            <label for="email">Email Address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="e.g. ali@email.com"
+              autocomplete="email"
+              required
+            />
+
+            <label for="phone">Phone Number</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="+213 55 123 456"
+              autocomplete="tel"
+              required
+            />
+
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob" required />
+          </fieldset>
+
+          <fieldset>
+            <legend>Select Your Plan</legend>
+
+            <label>
+              <input type="radio" name="plan" value="bronze" required />
+              Bronze Plan
+            </label>
+
+            <label>
+              <input type="radio" name="plan" value="silver" />
+              Silver Plan
+            </label>
+
+            <label>
+              <input type="radio" name="plan" value="gold" />
+              Gold Plan
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Additional Information</legend>
+
+            <label for="goals">Fitness Goals</label>
+            <textarea
+              id="goals"
+              name="goals"
+              rows="4"
+              placeholder="Tell us your goals..."
+            ></textarea>
+
+            <label for="hear-about">How did you hear about us?</label>
+            <select id="hear-about" name="hear_about">
+              <option value="">-- Select --</option>
+              <option value="social">Social Media</option>
+              <option value="friend">Friend / Family</option>
+              <option value="google">Google</option>
+              <option value="other">Other</option>
+            </select>
+          </fieldset>
+
+          <fieldset>
+            <legend>Terms</legend>
+
+            <label>
+              <input type="checkbox" name="terms" required />
+              I agree to Terms and Privacy Policy
+            </label>
+
+            <label>
+              <input type="checkbox" name="newsletter" />
+              Subscribe to newsletter
+            </label>
+          </fieldset>
+
+          <button type="submit">Submit Registration</button>
+        </form>
+      </section>
+
+      <!-- PAYMENT -->
+      <section id="payment">
+        <h2>Payment Methods</h2>
+        <p>We accept the following payment methods:</p>
+
+        <ul>
+          <li>💳 Credit / Debit Card</li>
+          <li>💵 Cash at gym</li>
+          <li>📱 BaridiMob / CCP</li>
+          <li>🏦 Bank Transfer</li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <section>
+        <h2>Contact Us</h2>
+        <ul>
+          <li>Email: MyGymFitness@gmail.com</li>
+          <li>Phone: +213 55 123 456</li>
+          <li>Address: Constantine, Algeria</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Follow Us</h2>
+        <ul>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">TikTok</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Opening Hours</h2>
+        <ul>
+          <li>Sun–Thu: 06:00 - 22:00</li>
+          <li>Fri–Sat: 08:00 - 12:00</li>
+        </ul>
+      </section>
+
+      <p>© 2026 My Gym Fitness. All rights reserved.</p>
+    </footer>
+    <script src="./membership.js"></script>
+  </body>
+</html>

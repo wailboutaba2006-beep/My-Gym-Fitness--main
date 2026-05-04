@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Classes Page</title>
+    <link rel="stylesheet" href="classes.css" />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+         <img src="../logo.png" alt="My Gym Fitness Logo" class="logo_img" width="80px">
+          <h1 class="logot">My Gym Fitness</h1>
+         </div>
+      <!-- Navigation Bar -->
+      <nav>
+        <ul class="navbar">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../classes/classes.html" class="active">Classes</a></li>
+          <li><a href="../membership/membership.html">Membership</a></li>
+          <li><a href="../trainers/trainers.html">Trainers</a></li>
+          <li><a href="../contact/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <!-- Page title + short description -->
+      <div class="tit">
+        <h2>Fitness Sessions</h2>
+        <p>Check Out Our Variety Of Gym Classes Now.</p>
+      </div>
+    <div id="filters">
+      <!--Trainer-->
+      <select id="trainerFilter">
+        <option value="">All Trainers</option>
+      </select>
+      <!--Day-->
+      <div id="dayFilter">
+    <button class="aa" data-day="" class="active-filter">All Days</button>    <button class="aa" data-day="Sunday">Sunday</button>
+    <button class="aa" data-day="Monday">Monday</button>
+    <button class="aa" data-day="Tuesday">Tuesday</button>
+    <button class="aa" data-day="Wednesday">Wednesday</button>
+    <button class="aa" data-day="Thursday">Thursday</button>
+    <button class="aa" data-day="Friday">Friday</button>
+    <button class="aa" data-day="Saturday">Saturday</button>
+  </div>
+  <!-- Difficulty -->
+  <div id="difficultyFilter">
+    <button class="aa" data-difficulty="All" class="active-filter">All</button>    <button class="aa" data-difficulty="Beginner">Beginner</button>
+    <button class="aa" data-difficulty="Intermediate">Intermediate</button>
+    <button class="aa" data-difficulty="Advanced">Advanced</button>
+  </div>
+</div>
+    </div>
+      <table>
+        <caption class="caption">
+          Available Gym Classes
+        </caption>
+        <thead>
+          <tr>
+            <th id="nameHeader">Class Name</th>
+<th>Trainer</th>
+<th>Day</th>
+<th id="timeHeader">Time</th>
+<th id="durationHeader">Duration</th>
+<th>Difficulty Level</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <!--uses in JS-->
+      <section id="filter-note">
+        <h2>Filter Classes</h2>
+        <p>
+          Filters will be available soon to sort classes by day, trainer, or
+          difficulty.
+        </p>
+      </section>
+    </main>
+    <footer>
+      <section>
+        <h2>Contact Us</h2>
+        <p>Email: MyGymFitness@gmail.com</p>
+        <p>Phone: +213 55 123 456</p>
+        <p>Address: Algeria, Constantine</p>
+      </section>
+
+      <section>
+        <h2>Follow Us</h2>
+        <ul>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">TikTok</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Opening Hours</h2>
+        <ul>
+          <li>(Sunday - Thursday): 06:00 AM - 10:00 PM</li>
+          <li>(Friday & Saturday): 08:00 AM - 12:00 PM</li>
+        </ul>
+      </section>
+      <p>© 2026 My Gym Fitness. All rights reserved.</p>
+    </footer>
+    <script src="classes.js"></script>
+  </body>
+</html>
